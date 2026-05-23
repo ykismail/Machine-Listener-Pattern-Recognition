@@ -1,0 +1,16 @@
+# Ignore virtual environment
+env/
+env
+
+# Ignore local datasets and features to keep the image small
+data/
+data
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
